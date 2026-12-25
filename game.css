@@ -9,7 +9,7 @@ button { font: inherit; color: inherit; background: none; border: 0; text-align:
 button:focus-visible { outline: 3px solid var(--teal); outline-offset: 3px; }
 em { font-style: normal; }
 #wait, .fail { position: fixed; inset: 0; display: grid; place-items: center; font-weight: 700; text-align: center; padding: 2em; }
-.ready #wait { display: none; }
+.ready #wait, #ui:has(.fail) ~ #wait { display: none; }
 
 /* Keycaps, from Escape. */
 kbd { display: inline-grid; place-items: center; min-width: 2.1em; height: 2.1em; padding: 0 0.45em; font: 700 0.86em/1 "Martian Mono", monospace; color: var(--ink); background: #fffdf4; border: 2px solid var(--ink); border-bottom-width: 5px; border-radius: 0.42em; vertical-align: middle; }
