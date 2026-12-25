@@ -1,6 +1,6 @@
 @font-face { font-family: "Martian Mono"; font-weight: 700; src: url(mono-700.woff2) format("woff2"); font-display: block; }
 @font-face { font-family: "Martian Mono"; font-weight: 500; src: url(mono-500.woff2) format("woff2"); font-display: block; }
-:root { --ink: #1c1f27; --paper: #fbf6e6; --rule: #d8e3e4; --teal: #1f7f8a; --amber: #ffb21e; --red: #ff3a2f; --u: clamp(12px, 0.55vw + 0.62vh, 19px); }
+:root { --ink: #1c1f27; --paper: #fbf6e6; --rule: #d8e3e4; --teal: #1f7f8a; --amber: #ffb21e; --red: #ff3a2f; --u: clamp(12px, 0.5vw + 1.02vh, 22px); }
 * { box-sizing: border-box; margin: 0; }
 html, body { height: 100%; overflow: hidden; background: var(--paper); color: var(--ink); font: 500 var(--u)/1.35 "Martian Mono", ui-monospace, monospace; -webkit-user-select: none; user-select: none; touch-action: none; overscroll-behavior: none; }
 #sky { position: fixed; inset: 0; width: 100%; height: 100%; display: block; touch-action: none; }
@@ -16,13 +16,13 @@ kbd { display: inline-grid; place-items: center; min-width: 2.1em; height: 2.1em
 kbd.on { background: var(--amber); border-bottom-width: 2px; margin-top: 3px; height: calc(2.1em - 3px); }
 
 /* The menu is a sheet of grid paper with a folded corner. */
-.menu { position: absolute; inset: 0 auto 0 0; width: min(45em, 47vw); padding: 2.6em 5.4em 1.6em 2.8em; display: flex; flex-direction: column; justify-content: center; gap: 1.25em; pointer-events: auto; background: linear-gradient(var(--rule) 1.5px, transparent 1.5px) 0 -1px / 2em 2em, linear-gradient(90deg, var(--rule) 1.5px, transparent 1.5px) -1px 0 / 2em 2em, var(--paper); clip-path: polygon(0 0, 100% 0, calc(100% - 3.2em) 100%, 0 100%); transform: translateX(-104%); visibility: hidden; transition: transform 0.38s cubic-bezier(0.5, 0, 0.2, 1), visibility 0s 0.38s; }
+.menu { position: absolute; inset: 0 auto 0 0; width: min(42em, 50vw); padding: 1.6em 5em 1.2em 2.6em; display: flex; flex-direction: column; justify-content: center; gap: 1.05em; pointer-events: auto; background: linear-gradient(var(--rule) 1.5px, transparent 1.5px) 0 -1px / 2em 2em, linear-gradient(90deg, var(--rule) 1.5px, transparent 1.5px) -1px 0 / 2em 2em, var(--paper); clip-path: polygon(0 0, 100% 0, calc(100% - 3.2em) 100%, 0 100%); transform: translateX(-104%); visibility: hidden; transition: transform 0.38s cubic-bezier(0.5, 0, 0.2, 1), visibility 0s 0.38s; }
 .in-menu .menu { transform: none; visibility: visible; transition: transform 0.38s cubic-bezier(0.2, 0.8, 0.3, 1); }
-h1 { font-size: 4.3em; line-height: 0.95; letter-spacing: -0.07em; font-weight: 700; }
+h1 { font-size: 4em; line-height: 0.95; letter-spacing: -0.07em; font-weight: 700; }
 .levels { display: grid; gap: 0.35em; }
 .row { display: grid; grid-template-columns: auto 1fr auto; gap: 0.9em; align-items: center; padding: 0.42em 0.6em; border-radius: 0.5em; width: 100%; }
 .row strong { display: block; font-size: 1.18em; letter-spacing: -0.03em; }
-.row em, .side em, .kind em { font-size: 0.74em; opacity: 0.72; display: block; }
+.row em, .side em, .kind em { font-size: 0.8em; opacity: 0.78; display: block; }
 .row:hover { background: #1c1f2712; }
 .row.on { background: var(--ink); color: var(--paper); }
 .row.on kbd { background: var(--amber); border-color: var(--amber); border-bottom-color: #b9770a; }
