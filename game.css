@@ -143,3 +143,4 @@ p.speedy { font-size: max(12px, 0.85em); opacity: 0.8; }
 .price { display: flex; justify-content: space-between; align-items: baseline; gap: 1em; } .price b { font-size: 1.15em; }
 .pay.main { border-color: var(--ink); } .pay.main::after { content: none; } .slot.can::after { right: -4px; top: -4px; bottom: auto; }
 .level .bx.on text { opacity: 1; } .level .bx .tk { transform: translate(46px, -24px) scale(0.72); stroke: var(--teal); } .level .bx { width: 2em; }
+.set, .end { touch-action: pan-y; }
