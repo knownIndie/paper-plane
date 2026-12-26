@@ -134,3 +134,4 @@ p.speedy { font-size: max(12px, 0.85em); opacity: 0.8; }
 /* A small phone, sideways: short words beside the plane, and part names that fit their boxes. */
 @media (max-height: 520px) and (min-aspect-ratio: 1/1) { .gale .long { display: none; } .tools .btn { padding: 0 0.7em; } .slots.n3 .slot, .slots.n5 .slot, .slots.n6 .slot { letter-spacing: -0.06em; padding: 5px 6px; } }
 @media (max-aspect-ratio: 1/1) { .tools { top: calc(132px + var(--t)); } }
+@media (max-width: 400px) and (max-aspect-ratio: 1/1) { .slots.n4 { grid-template-columns: 1fr 1fr 1fr 1.24fr; } .slots.n4 .slot { padding: 5px 6px; letter-spacing: -0.05em; } }
