@@ -83,3 +83,9 @@ h2 { font-size: 2.3em; line-height: 1; letter-spacing: -0.06em; display: flex; f
 @keyframes ink { to { stroke-dashoffset: 0; } }
 .fleet { display: flex; flex-wrap: wrap; align-items: center; gap: 0.35em; margin: 0.3em 0; } .fleet span { width: 1.9em; opacity: 0.22; } .fleet span.got { opacity: 1; } .fleet svg { width: 100%; height: auto; display: block; } .fleet em { font-style: normal; font-size: max(11px, 0.8em); margin-left: 0.6em; }
 @media (prefers-reduced-motion: reduce) { .trail .ink { animation: none; stroke-dashoffset: 0; } }
+.bx { width: 1.7em; height: auto; overflow: visible; display: block; } .bx path { fill: none; stroke: var(--ink); stroke-width: 9; stroke-linejoin: round; stroke-linecap: round; } .bx .tk { stroke-width: 13; } .bx.fresh .tk { stroke: var(--amber); stroke-dasharray: 1; stroke-dashoffset: 1; animation: ink 0.5s 0.5s ease-out forwards; }
+.ticks { display: flex; gap: 0.5em; margin-bottom: 0.4em; } .ticks button { padding: 0.45em 0.5em; border-radius: 0.4em; min-height: 40px; } .ticks .now { background: var(--amber); } .ticks :disabled { opacity: 0.3; }
+.list { list-style: none; margin: 0; padding: 0; display: grid; gap: 0.35em; } .list li { display: grid; grid-template-columns: 1.9em 1fr auto; align-items: center; gap: 0.7em; } .list .shut { opacity: 0.4; } .list .fresh b { font-size: 1.15em; }
+@keyframes ink { to { stroke-dashoffset: 0; } }
+@media (prefers-reduced-motion: reduce) { .bx.fresh .tk { animation: none; stroke-dashoffset: 0; } }
+#sky { transition: opacity 0.18s; } .bare #sky { opacity: 0; }
