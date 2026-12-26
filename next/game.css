@@ -131,3 +131,6 @@ p.speedy { font-size: max(12px, 0.85em); opacity: 0.8; }
   .big { top: 16%; } .aimed { top: 13%; font-size: 1.4em; } .hint { bottom: calc(6% + var(--b)); white-space: normal; width: 90%; text-align: center; } .hint.wait { top: calc(13% + 5.6em); }
 }
 .trail text { font: 700 26px "Martian Mono", monospace; fill: var(--ink); } .act button { padding: 0.3em 0.4em; letter-spacing: -0.03em; } .gain .sum { font-size: 1.15em; }
+/* A small phone, sideways: short words beside the plane, and part names that fit their boxes. */
+@media (max-height: 520px) and (min-aspect-ratio: 1/1) { .gale .long { display: none; } .tools .btn { padding: 0 0.7em; } .slots.n3 .slot, .slots.n5 .slot, .slots.n6 .slot { letter-spacing: -0.06em; padding: 5px 6px; } }
+@media (max-aspect-ratio: 1/1) { .tools { top: calc(132px + var(--t)); } }
