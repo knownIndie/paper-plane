@@ -130,3 +130,4 @@ p.speedy { font-size: max(12px, 0.85em); opacity: 0.8; }
   .end, .set { left: 0; right: 0; top: auto; bottom: 0; transform: none; width: auto; max-height: calc(100% - 8px - var(--t)); padding: 26px calc(16px + var(--r)) calc(18px + var(--b)) calc(16px + var(--l)); clip-path: polygon(0 14px, 100% 0, 100% 100%, 0 100%); } .in-end .end, .set.open { grid-template-columns: 1fr; gap: 12px; } .set.open { gap: var(--gap); }
   .big { top: 16%; } .aimed { top: 13%; font-size: 1.4em; } .hint { bottom: calc(6% + var(--b)); white-space: normal; width: 90%; text-align: center; } .hint.wait { top: calc(13% + 5.6em); }
 }
+.trail text { font: 700 26px "Martian Mono", monospace; fill: var(--ink); } .act button { padding: 0.3em 0.4em; letter-spacing: -0.03em; } .gain .sum { font-size: 1.15em; }
